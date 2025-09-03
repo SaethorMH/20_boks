@@ -170,7 +170,7 @@
 
 .box15 .content {
   /*Her indsættes de to baggrunde vha. background separeret af komma - husk at den der skal ligge øverst skal stå først*/
-  background-image: url(/bg_images/blomst.png),
+  background-image: url(./bg_images/blomst.png),
     linear-gradient(to right, orange, violet, rgb(62, 184, 255));
   /* størrelse på de to baggrunde separeret af komma */
   background-size: 25%, 100%;
